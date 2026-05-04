@@ -76,6 +76,10 @@ dynamic-ping-pong/
 - **Ball physics** — speed increases slightly on each paddle hit. Hit angle is computed from the relative position on the paddle, giving players control over direction.
 - **Particle system** — lightweight array of particle objects, each with position, velocity, and a `life` value that fades and shrinks them over time.
 
+## 🎮 Live Demo
+
+[![Play Live](https://img.shields.io/badge/▶%20PLAY%20LIVE-00e5c0?style=for-the-badge&logoColor=000000)](https://ping-pong-mauve.vercel.app)
+
 ## 📜 License
 
 MIT — free to use, modify, and distribute.
