@@ -3,11 +3,11 @@
 A fully playable, two-player Ping Pong game built with vanilla HTML, CSS, and JavaScript. No libraries, no frameworks — just clean, well-structured code.
 
 <img width="1908" height="908" alt="image" src="https://github.com/user-attachments/assets/1529713c-4425-42fd-843f-4e23c96173cd" />
-
+</br>
 <img width="1906" height="910" alt="image" src="https://github.com/user-attachments/assets/e8758a78-7ce9-49dc-9a17-aa26ef0ec02f" />
-
+<br/>
 <img width="1911" height="906" alt="image" src="https://github.com/user-attachments/assets/4f010384-ee87-4346-8c4e-69584472ad21" />
-
+<br/>
 
 
 
